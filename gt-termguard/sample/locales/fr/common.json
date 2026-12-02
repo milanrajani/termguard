@@ -1,0 +1,2 @@
+{ "nav": { "workspace": "Espace de travail", "billing": "Facturation" },
+  "settings": { "title": "Paramètres de l'espace de travail", "sync": "Activer Smart Sync", "invoices": "Historique de paiement" } }

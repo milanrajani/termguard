@@ -1,0 +1,22 @@
+termguard: 5 terminology drift issue(s)
+
+[ui] es  locales/es/common.json  (settings.title)
+   "Workspace" should be "Espacio de trabajo"
+   found: Ajustes del área de trabajo
+
+[ui] es  locales/es/common.json  (settings.sync)
+   "Smart Sync" should be "Smart Sync"
+   found: Activar Sincronización inteligente
+
+[ui] fr  locales/fr/common.json  (settings.invoices)
+   "Billing" should be "Facturation"
+   found: Historique de paiement
+
+[docs] es  docs/es/getting-started.md  (whole file)
+   "Workspace" should be "Espacio de trabajo"
+   found: approved term used 1 of 2 times
+
+[docs] es  docs/es/getting-started.md  (whole file)
+   "Smart Sync" should be "Smart Sync"
+   found: approved term used 0 of 1 times
+

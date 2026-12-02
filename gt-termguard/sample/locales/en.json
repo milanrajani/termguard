@@ -1,0 +1,2 @@
+{ "nav": { "workspace": "Workspace", "billing": "Billing" },
+  "settings": { "title": "Workspace settings", "sync": "Turn on Smart Sync", "invoices": "Billing history" } }
